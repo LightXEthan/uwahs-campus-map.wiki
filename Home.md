@@ -4,3 +4,12 @@ Week 2 Meeting agenda - with auditor
 * The meetings this week
 * Git project board, how its used
 * Prep for sprint session on Tuesday
+
+**Roles**
+
+* Ethan - Project Manager
+* Tomas - Client liaison (& technical query to clients), communication towards the client including weekly updates of the progress
+* Daniel - Project controller, monitoring the progress of the project, managing the todo list, monitoring the schedule, checking if tasks are on track to reach their estimated times. As discussed in the Project management lecture (Lecture 3)
+* Elena - Minute/time taker, Check the timesheets are completed and team members are tracking their book hours (using toggl)
+* Joshua - Q/A manager (tester), making sure that the design and features in the code are meeting the requirements
+_Role descriptions are from lecture notes_
