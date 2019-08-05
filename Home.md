@@ -1,4 +1,10 @@
-Week 2 Meeting agenda - with auditor
+**Meeting Times - Room 2 unless specified otherwise**
+* Auditor Meeting Monday 10am
+* General Team Meeting 11am
+* Client Meeting Wednesday 2pm
+* Mentor Meeting Friday 11am
+
+Week 2 Meeting agenda - with auditor  05/08/2019
 * Meet with auditor
 * The meetings this week
 * Skill set
@@ -17,9 +23,3 @@ Week 2 Meeting agenda - with auditor
 * Elena - Minute/time taker, Check the timesheets are completed and team members are tracking their book hours (using toggl)
 * Joshua - Q/A manager (tester), making sure that the design and features in the code are meeting the requirements
 _Role descriptions are from lecture notes_
-
-**Meeting Times - Room 2 unless specified otherwise**
-* Auditor Meeting Monday 10am
-* General Team Meeting 11am
-* Client Meeting Wednesday 2pm
-* Mentor Meeting Friday 11am
