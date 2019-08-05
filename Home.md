@@ -1,6 +1,7 @@
 Week 2 Meeting agenda - with auditor
 * Meet with auditor
 * The meetings this week
+* Skill set
 * Discussion of roles, set up
 * Git project board, how it's used
 * Prep for sprint session on Tuesday
