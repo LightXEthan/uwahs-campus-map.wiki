@@ -5,21 +5,23 @@ Date: 5 August 2019
 Time: 10:15am – 10:50 am
 Attendees: Jong Kyung Kim (Daniel), Tomas James Mijat, Joshua Richard Mussell, Ethan Li-Ming Chin, Huey Charn Lee (Elena)
 Guest: Sumayyah Ahmad
+
 Agenda items
-1.	Discussion of roles
-Ethan – Project Manager 
+1. Discussion of roles
+
+* Ethan – Project Manager 
 Responsibilities: manage meetings with the team, auditor and mentor, submit book hours, timesheet and minutes to the auditor on a weekly basis.
 
-Tomas – Client Liaison 
+* Tomas – Client Liaison 
 Responsibilities: communicate with the client and update client on weekly progress, outcomes and challenges.
 
-Joshua – Q/A Manager (Tester)
+* Joshua – Q/A Manager (Tester)
 Responsibilities: making sure that the design and features in the code are meeting the requirements.
 
-Daniel – Project Controller
+* Daniel – Project Controller
 Responsibilities: monitor progress of the project and making sure everybody keeps up with the timeline.
 
-Elena – Minute/time taker
+* Elena – Minute/time taker
 Responsibilities: record meeting minutes and manage group timesheets.
 
 2. Discussion of meetings happening this week
