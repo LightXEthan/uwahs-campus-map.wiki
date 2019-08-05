@@ -2,7 +2,7 @@
 * Auditor Meeting Monday 10am
 * General Team Meeting 11am
 * Client Meeting Wednesday 2pm
-* Mentor Meeting Friday 11am
+* Mentor Meeting Friday 11am - Room 1
 
 Week 2 Meeting agenda - with auditor  05/08/2019
 * Meet with auditor
