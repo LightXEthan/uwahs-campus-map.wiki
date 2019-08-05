@@ -1,10 +1,10 @@
-CITS3200 Group 23
-Minutes of Meeting 1 (Week 2) 
-Location: Barry J Marshall Library Group Study Room 2
-Date: 5 August 2019
-Time: 10:15am – 10:50 am
-Attendees: Jong Kyung Kim (Daniel), Tomas James Mijat, Joshua Richard Mussell, Ethan Li-Ming Chin, Huey Charn Lee (Elena)
-Guest: Sumayyah Ahmad
+<p>CITS3200 Group 23</p>
+<p>Minutes of Meeting 1 (Week 2)</p>
+<p>Location: Barry J Marshall Library Group Study Room 2</p>
+<p>Date: 5 August 2019</p>
+<p>Time: 10:15am – 10:50 am</p>
+<p>Attendees: Jong Kyung Kim (Daniel), Tomas James Mijat, Joshua Richard Mussell, Ethan Li-Ming Chin, Huey Charn Lee (Elena)</p>
+<p>Guest: Sumayyah Ahmad</p>
 
 Agenda items
 1. Discussion of roles
