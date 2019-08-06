@@ -4,5 +4,5 @@ Agenda Tuesday Meeting - Start of sprint
 * In-depth overview of the requirements for the sprint (Getting templates ready, google docs?)
 - Risk Register, non-technical risks
 - Skills discussions, strengths, weaknesses
-
+- Discussion of potential question/queries the team can bring up to the client in Wednesday meeting.
 
