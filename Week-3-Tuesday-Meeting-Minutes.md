@@ -9,7 +9,7 @@ Agenda Items
 -	defined scope of work
 -	brainstormed on what makes the app engaging. Members decided to focus on the historical aspect without cramming the app with other features.
 -	discussed shortcoming of google maps (no direct path between building within UWA). Further researched is needed.
--	discussed timeline and for completing all the documents
+-	discussed timeline for completing all the documents
 	
 2.	Discussion of git collaboration workflow
 -	pull request
