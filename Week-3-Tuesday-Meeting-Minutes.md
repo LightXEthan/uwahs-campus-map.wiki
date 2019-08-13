@@ -1,18 +1,28 @@
-Agenda
-- Discussion of sprint 1 documents
-  - Tomas raised concern about writing docs without having discussed the actual scope of work
-  - discussed how to make the app engaging (historical point of view, have a todo list (but we don't want too many features)
-  - discussed shortcoming of google maps, no direct path between buildings, need further research (google direction api)
-  - discussed timeline for completing sprint 1
-- Discussion of git collaboration workflow
-  - Ethan shared resources
-- Discussion of technologies used
-  - react native or web, team inclined towards web
-  - will try to sell PWA to client, get their consent
-- Discussion of resources backup
-  - store files on firebase?
-- Discussion of milestones for client report
-  - define scope, google map, gps locations, backend, admin front end, testing, 
+<p>Minutes of Meeting 5 (Week 3)</p>
+<p>Barry J Marshall Library Group Study Room 2</p>
+<p>13 August 2019, 11:00pm - 12:30pm</p>
+
+Attendees: Jong Kyung Kim (Daniel), Tomas James Mijat, Joshua Richard Mussell, Ethan Li-Ming Chin, Huey Charn Lee (Elena)
+
+Agenda Items
+1.	Discussion of Sprint 1 documents
+-	defined scope of work
+-	brainstormed on what makes the app engaging. Members decided to focus on the historical aspect without cramming the app with other features.
+-	discussed shortcoming of google maps (no direct path between building within UWA). Further researched is needed.
+-	discussed timeline and for completing all the documents
+	
+2.	Discussion of git collaboration workflow
+-	pull request
+
+3.	Discussion of technologies used
+-	members incline towards progressive web app (PWA)
+-	discussed selling points of PWA for client communications
+
+4. Discussion of milestones for client progress report
+-	define scope, google maps, backend, GPS locations, prototype, admin front end, testing, documentation, admin training, and other features if any.
+
+5. Discussion of graphical user interface (GUI) of the app
+
 
 
   
