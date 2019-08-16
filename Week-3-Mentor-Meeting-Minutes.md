@@ -1,22 +1,31 @@
-Agenda Items
-1. Members explained app to Arian
-- scope, client's expectations
-2. Tomas brief Arian on client progress report
-3. Testing
-4. Arian suggested Test driving development, entity testing
-5. Technology stack 
-6. planning poker
-7. UX, 
-8. Azure devops - source control, unlimited storage, boards for user stories, free
-9. security - not much, no authentication, api management layer- guard from being heavily hit by bots
-10. xamarin - like react native - need to learn syntax
-11. reduce round trips, package data
-12. javascript framework - pick one
-13. google map - no direct route - pick a centre point, direct from there.
-14. once user arrived, show you have arrived, show photos, suggest other points of interest nearby through distance, or show this is number one place.
-15. talked about all sprints
-16. Focus on front end, presentation as code is not marked, sell on scalabillity - our web api
-17. Look into nodejs
-18. wireframe - to draw out the app to show client, using powerpoint
+<p>Minutes of Meeting 7 (Week 3)</p>
+<p>Location:	Barry J Marshall Library Group Study Room 2</p>
+<p>Date:	14 August 2019</p>
+<p>Time:	2:30 pm – 3:45 pm</p>
+<p>Attendees:	Jong Kyung Kim (Daniel), Tomas James Mijat, Joshua Richard Mussell, Ethan Li-Ming Chin, Huey Charn Lee (Elena)</p>
+<p>Mentor:	Arian Nevjestic</p>
+<p>Agenda items</p>
+
+1.	Discussion of project scope and requirements
+-	Members briefed Arian on project scope and client’s expectations
+-	Tomas went through client progress report with Arian
+
+2.	Discussion of testing
+-	Arian suggested test-driven development (TDD) 
+
+3.	Discussion of technology stack and tools
+-	Arian suggested the use of Azure DevOps for user stories and test cases
+-	Arian suggested the possibility of implementing an API management layer to guard our app from being attacked by bots
+-	Arian suggested that we can reduce round trip times by packaging the data
+-	Arian advised that we look into NodeJS for JavaScript backend
+-	Members agreed to employ ReactJS as JavaScript framework
+-	Arian mentioned the possibility of wireframing our app using PowerPoint – something to show to the client and get their consent on the design
+ 
+
+Action items	
+1. Set up Azure DevOps - All members
+
+
+
 
 
