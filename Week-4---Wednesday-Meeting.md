@@ -1,4 +1,4 @@
-### Tuesday 21st August Team Meeting ###
+### Wednesday 21st August Team Meeting ###
 ***
 **Agenda for Team Meeting:**
 * Suggest Wednesday as new meeting time.
