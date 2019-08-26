@@ -7,6 +7,7 @@ The goal of this meeting is to introduce all members to the current workflow mod
 * Branch naming convention
 * Documentation format
 * Format of tasks on the board
-* Git integration with Discord
 * Role changes
+* Git integration with Discord
 * Practise workflow by adding to the readme
+* Discussion of sprint
