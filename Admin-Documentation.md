@@ -47,3 +47,5 @@ This page is documentation of how to add history excerpts and update the map wil
 1. Go to the Authentication tab found on the left sidebar
 2. Click on the "Add User" button
 3. Enter in the email and password of the new user
+
+![Add new user login gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fadduser.gif?alt=media&token=663097f9-ca92-4bbd-83e8-901886cc9aab)
