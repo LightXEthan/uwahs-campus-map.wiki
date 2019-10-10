@@ -1,4 +1,3 @@
-# Admin Documentation
 This page is documentation of how to add history excerpts and update the map will be created for maintaining the system which will be done by members of the UWAHS. This will include the services that have a significant financial component if the solution is scaled up. [Admin Docs (Google Docs)](https://docs.google.com/document/d/10gdYadvstPJsvLgVOITtL9broGYZLcEHMGWToa03S_E/edit?usp=sharing)
 
 **What’s found in a point of interest (poi)**
