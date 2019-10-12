@@ -30,7 +30,20 @@ This page is documentation of how to add history excerpts and update the map wil
 3. Double click the file
 4. Click save to complete the action
 
-![Add media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2FAddfile.gif?alt=media&token=16a6542c-8eae-4bea-a505-a8e5be3f707e)
+![Add media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fimagefile2.gif?alt=media&token=f3aba5b2-a6f9-4326-becc-a9c9244b4a59)
+
+**Editing an image file**
+1. Click on an image to be edited
+2. Edit name/description
+3. Click save to complete the action
+
+![Editing image file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fedit%20image.gif?alt=media&token=1066e7ec-861d-4e7f-a487-8a4d10d13b8a)
+
+**Editing an audio file**
+1. Click the audio tab
+2. Click on the pencil icon next to the audio file 
+3. Edit name/description
+4. Click save to complete the action
 
 **Deleting a point of interest**
 1. Click on the pencil icon next to the point of interest 
@@ -41,8 +54,16 @@ This page is documentation of how to add history excerpts and update the map wil
 **Deleting an image file**
 1. Click on the pencil icon next to the point of interest 
 2. Click on the image to be deleted.
+3. Click delete button
+4. Confirm deletion
 
-![Delete media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2FDeletefile.gif?alt=media&token=4a01431b-3f13-4b98-984d-adc7326716c7)
+![Delete media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fdeletefile2.gif?alt=media&token=1d3a028d-c49c-4ff6-b9b0-9d0bba1195d4)
+
+**Deleting an audio file**
+1. Click the audio tab
+2. Click on the pencil icon next to the audio file 
+3. Click the delete button
+4. Confirm deletion
 
 **Video guide on logging into firebase:**
 1. Go to link: https://console.firebase.google.com
