@@ -1,13 +1,13 @@
 The idea of this document is to provide detailed discussion and documentation on the relevant technologies and services that will be used in the project. This includes a description of what the technology is, the benefits of using over similar technologies, the risks or costs involved, why this tech used for this project. This document will allow other students the ability to further develop this project.
 
 ### Document References
-- Requirements Analysis Document - Describes what the project is seeking to achieve, including requirements and considerations for those requirements.
-- Skills and Resource Audit - Provides the skills and tools that are needed to carry out the project. This includes links to documentation and useful information.
-- Risk Register - A discussion of possible risks to the project.
-- Project Acceptance Test - A document listing the test cases for the project that will determine the progress of the project.
-- A set of stories - A set of high-level scenarios that will determine the success of the project.
-- Admin documentation - Instructions for the admins for adding/editing/deleting pois for the UWAHS members/volunteers
-- Features list - A list of features and ideas for the future development of the project
+- **Requirements Analysis Document** - Describes what the project is seeking to achieve, including requirements and considerations for those requirements.
+- **Skills and Resource Audit** - Provides the skills and tools that are needed to carry out the project. This includes links to documentation and useful information.
+- **Risk Register** - A discussion of possible risks to the project.
+- **Project Acceptance Test** - A document listing the test cases for the project that will determine the progress of the project.
+- **A set of stories** - A set of high-level scenarios that will determine the success of the project.
+- **Admin documentation** - Instructions for the admins for adding/editing/deleting pois for the UWAHS members/volunteers
+- **Features list** - A list of features and ideas for the future development of the project
 
 
 ### Firebase - https://firebase.google.com/
