@@ -12,7 +12,7 @@ The idea of this document is to provide detailed discussion and documentation on
 
 ### Firebase - https://firebase.google.com/
 A back-end service backed by Google that manages infrastructure and hosts mobile and web apps. It supports iOS, Android and websites. It comes with easy to understand documentation and a large range of video tutorials. It comes with many Google services such as database management, authentication, cloud storage and more. Deploying an app on Firebase will automatically deploy using an SSL certificate which gives it HTTPS support. This will be needed for a location-based app. Firebase provides user-friendly back-end management and generous free tier and pricing. It provides easy scaling when there is an increased number of users.
-Firestore is being looked at for users reading data from the database. Media such as images and audio files will be queried using Firestore so all the data isn’t stored on the user’s phone. This data will also be frequently accessed so using Firestore may be a better choice than firebase realtime database. For info about that here: [Cloud Firestore](https://firebase.googleblog.com/2017/10/cloud-firestore-for-rtdb-developers.html). Firebase services used:
+Firestore is being looked at for users reading data from the database. Media such as images and audio files will be queried using Firestore so all the data isn’t stored on the user’s phone. This data will also be frequently accessed so using Firestore may be a better choice than Firebase realtime database. For info about that here: [Cloud Firestore](https://firebase.googleblog.com/2017/10/cloud-firestore-for-rtdb-developers.html). Firebase services used:
 * Hosting - to host the website so it is available to the public
 * Firestore - for database storage of points of interest
 * Storage - for file storage of mp3 files and images
@@ -20,7 +20,7 @@ Firestore is being looked at for users reading data from the database. Media suc
 * Functions - for optimization of Firestore reads (not implemented)
 
 ### Google Maps API - https://developers.google.com/maps/documentation/
-This app will use the same map as seen in Google maps. Attributes of the map can be changed to fit the needs of the app such as adding our own markers, changing the style of the map, adding UX element on top of it, etc. The app may require a search function to look for certain buildings. 
+This app will use the same map as seen in Google maps. Attributes of the map can be changed to fit the needs of the app such as adding our own markers, changing the style of the map, adding the UX element on top of it, etc. The app may require a search function to look for certain buildings. 
 There are no pedestrian paths so using the directions API will be an issue. There are two ways of tackling it:
 - Requesting Google to add paths to the university, can take a long time (in progress)
 - Creating a path-finding algorithm from scratch (A*)
@@ -54,17 +54,17 @@ React is a Javascript library for building user interfaces.
 * https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial/
 
 ## React Router
-React Router is a library for client side routing in React apps. It can be a little difficult to understand hence we will have a quick explanation here. It should be noted that the app only uses basic routing hence it is not necessary to understand every facet of this library to continue working on the app.
+React Router is a library for client-side routing in React apps. It can be a little difficult to understand hence we will have a quick explanation here. It should be noted that the app only uses basic routing hence it is not necessary to understand every facet of this library to continue working on the app.
 
 **Terminology**
 - Routing: Routers determine what should load when a user visits a certain URL. It relates to the URLs and resources and matching components to a URL. 
-- Routes - Routers creates routes which the user can move to other pages of a website. eg. mywebsite.com/about - page will bring you to an about page and loads only the components for that page.
+- Routes - Routers create routes which the user can move to other pages of a website. eg. mywebsite.com/about - page will bring you to an about page and loads only the components for that page.
 - Navigation - Are the links to use the routes. They can be a hyperlink or button which the user interacts with to use the route to load onto a new site.
 
-When navigating to a new page eg. the about page, only the specific components for the page will load without needing to fetch the whole page from a server. This allows the page to be fast and dynamic and won’t need to refresh the page when navigating to different parts of the app. This is often used for single page applications which is what this page is.
+When navigating to a new page eg. the about page, only the specific components for the page will load without needing to fetch the whole page from a server. This allows the page to be fast and dynamic and won’t need to refresh the page when navigating to different parts of the app. This is often used for single-page applications which is ideal for this app.
 
 # Map
-Let's use the map as an example for routing. When the user loads the page, they will load the html from `public/index.html`. If you inspect this file, you will see a div element with id=”root”.
+Let's use the map as an example of routing. When the user loads the page, they will load the html from `public/index.html`. If you inspect this file, you will see a div element with id=”root”.
 
 ```<div id="root"></div>```
 
@@ -109,7 +109,7 @@ The `env_template` file is for the api keys, add the api keys and rename the fil
   4. Enable JavaScript Maps API
   5. Go to credentials and find the API Key, a verified billing account is needed to increase the number of map loads from one. To verify, a credit card is needed. There is no upfront costs. Otherwise, the map will have a ‘For Development Purposes’ watermark.
 
-Firestore: Location needs to be set up to be able to use firestore.
+Firestore: Location needs to be set up to be able to use Firestore.
 To do that, go to the Firebase project settings, under `Your Project`, there Google Cloud Platform (GCP), select your location.
 https://firebase.google.com/docs/projects/locations#default-cloud-location
 
@@ -125,7 +125,7 @@ Firebase services used: (You only need to select hosting as the other services c
 * Hosting - to host the website so it is available to the public
 * Firestore - for database storage of points of interest
 * Storage - for file storage of mp3 files and images
-* Functions - for optimization of firestore reads (not implemented yet)
+* Functions - for optimization of Firestore reads (not implemented yet)
 
 ### Making a new component - with React Router
 Let’s say you want to make a new component called documentation that users can access and read about the documentation of the development of the website.
@@ -138,7 +138,7 @@ Here is what we’ll need to do:
 
 
 1. **Add a component file.**
-Add a folder in components called Documentation and add a index.js file. Add a basic react component like the one below. This will look familiar if you have done the ReactJS tutorial.
+Add a folder in components called Documentation and add an index.js file. Add a basic react component like the one below. This will look familiar if you have done the ReactJS tutorial.
 ```
 import React from "react";
  
@@ -241,7 +241,7 @@ Relevant components:
 * PasswordChange
 * PasswordForget
 * Session
-* SignIn - responsible for the sign in form and submission of email and password
+* SignIn - responsible for the sign-in form and submission of email and password
 * SignOut
 
 Authentication is provided by Firebase Authentication which is implemented using SDKs and UI libraries to authenticate users. In this app, email authentication was implemented. You can see more information in the Firebase Authentication documentation.
@@ -294,15 +294,15 @@ Components that use this structure
   * Number of references
   * Date added
 
-Images and audio files are stored as maps which hold the name, url, metaid. The maps are stored in image and audio arrays. 
+Images and audio files are stored as maps that hold the name, url, metaid. The maps are stored in image and audio arrays. 
 The metadata of each file will be stored in a separate collection that holds description, name, filetype, filepath,(number of references), date added. This is used to delete files.
 This allows less complex coding for the reading of photo names/descriptions in the front-end and admin-back. This allows easy reading for the name of an image without having to search all documents in the files collection for the image’s title each time an image is loaded. Timestamps are appended to the name when uploading to the firebase storage to make them unique, so the same file can be uploaded multiple times in the event that an image is used twice.
 
 ### Working on map-back uploading files - Done
 Problem:
-Files cannot be directly uploaded into firestore. Firestore documents are too small.
+Files cannot be directly uploaded into Firestore. Firestore documents are too small.
 Fix:
-Files are stored in firebase storage, then the download link to the file is added to a firestore document.
+Files are stored in firebase storage, then the download link to the file is added to a Firestore document.
 Resources:
 * https://stackoverflow.com/questions/49529957/uploading-and-downloading-files-to-from-google-cloud-firestore
 * https://www.youtube.com/watch?v=SpxHVrpfGgU&ab_channel=Firebase
