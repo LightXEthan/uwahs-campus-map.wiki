@@ -50,8 +50,8 @@ React is a Javascript library for building user interfaces.
   - Firebase: Backend As A Service (https://firebase.google.com)
   - Reactstrap/Bootstrap: CSS framework (https://reactstrap.github.io)
 ## Good Resources 
-https://blog.bitsrc.io/building-a-todo-app-in-react-with-firebase-and-redux-ba3ab53a671b
-https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial/
+* https://blog.bitsrc.io/building-a-todo-app-in-react-with-firebase-and-redux-ba3ab53a671b
+* https://www.robinwieruch.de/complete-firebase-authentication-react-tutorial/
 
 ## React Router
 React Router is a library for client side routing in React apps. It can be a little difficult to understand hence we will have a quick explanation here. It should be noted that the app only uses basic routing hence it is not necessary to understand every facet of this library to continue working on the app.
@@ -122,19 +122,20 @@ https://firebase.google.com/docs/projects/locations#default-cloud-location
 
 Full Doc: https://github.com/firebase/quickstart-js/tree/master/firestore
 Firebase services used: (You only need to select hosting as the other services config files are already available in the code)
-Hosting - to host the website so it is available to the public
-Firestore - for database storage of points of interest
-Storage - for file storage of mp3 files and images
-Functions - for optimization of firestore reads (not implemented yet)
+* Hosting - to host the website so it is available to the public
+* Firestore - for database storage of points of interest
+* Storage - for file storage of mp3 files and images
+* Functions - for optimization of firestore reads (not implemented yet)
 
 ### Making a new component - with React Router
 Let’s say you want to make a new component called documentation that users can access and read about the documentation of the development of the website.
 
 Here is what we’ll need to do:
-Add a component file
-Add the path to the list of routes
-Add a route so users can access the subpage
-Build the component!
+* Add a component file
+* Add the path to the list of routes
+* Add a route so users can access the subpage
+* Build the component!
+
 
 1. **Add a component file.**
 Add a folder in components called Documentation and add a index.js file. Add a basic react component like the one below. This will look familiar if you have done the ReactJS tutorial.
@@ -222,11 +223,11 @@ Now we can build the component. Congratulations! You can now visit the page and 
 
 ## Map Front
 Relevant components:
-Map
-MapPage
-MapPOIInfo
-MapPOIList
-Navigation
+* Map
+* MapPage
+* MapPOIInfo
+* MapPOIList
+* Navigation
 
 Google Maps is used to display the map on the app using an API key. 
 The Map/index.js file contains the components for loading the app and includes a marker for showing the current location. The map gets the poi list from the POIList component which contains a list of poi data. 
@@ -260,7 +261,7 @@ Components that use this structure
   * Deleting poi
   * Deleting file from poi
 
-### Data structur
+### Data structure
 
 **Collection poi**
 * Document: random-id
@@ -308,9 +309,6 @@ Resources:
 * https://firebase.google.com/docs/firestore/manage-data/data-types
 * https://programmingwithmosh.com/javascript/react-file-upload-proper-server-side-nodejs-easy/
 * https://firebase.google.com/docs/storage/web/upload-files
-
-CORS Configuration - unsure if this is needed -https://firebase.google.com/docs/storage/web/download-files#cors_configuration
-To download file (images) directly into the browser, this allows you to see images. Gsutil will allow you to access cloud storage from the command line.
 
 ### About documentation
 https://chromium.googlesource.com/chromium/src/+/master/docs/documentation_best_practices.md
