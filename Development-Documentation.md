@@ -181,6 +181,7 @@ Now we can build the component. Congratulations! You can now visit the page and 
     * POIEditForm/
     * POIForm/
     * POIList/
+    * Session/
     * SignIn/
     * SignOut/
   * constants/
