@@ -13,3 +13,4 @@ Document References
 
 ## Demo
 ![Demo User](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/mainDemoUser.gif)
+![Demo Admin(https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/demoMainAdmin.gif)
