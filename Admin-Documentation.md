@@ -15,14 +15,14 @@ This page is documentation of how to add history excerpts and update the map wil
 2. Enter the details of the point of interest
 3. Click save to complete the action
 
-![Add point of interest gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2FAddpoi.gif?alt=media&token=09111f6a-fe77-413d-852e-f17f86bbe3f3)
+![Add point of interest gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/Addpoi.gif)
 
 **Editing a point of interest**
 1. Click on the pencil icon next to the point of interest 
 2. Edit the details of the point of interest 
 3. Click save to complete the action
 
-![Edit poi gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2FEditpoi.gif?alt=media&token=af51a148-a4dc-4132-981f-f7380bafbf5a)
+![Edit poi gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/Editpoi.gif)
 
 **Adding a new media file**
 1. Click on the “Choose file” button 
@@ -30,14 +30,14 @@ This page is documentation of how to add history excerpts and update the map wil
 3. Double click the file
 4. Click save to complete the action
 
-![Add media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fimagefile2.gif?alt=media&token=f3aba5b2-a6f9-4326-becc-a9c9244b4a59)
+![Add media file gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/imagefile2.gif)
 
 **Editing an image file**
 1. Click on an image to be edited
 2. Edit name/description
 3. Click save to complete the action
 
-![Editing image file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fedit%20image.gif?alt=media&token=1066e7ec-861d-4e7f-a487-8a4d10d13b8a)
+![Editing image file gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/edit%20image.gif)
 
 **Editing an audio file**
 1. Click the audio tab
@@ -49,7 +49,7 @@ This page is documentation of how to add history excerpts and update the map wil
 1. Click on the pencil icon next to the point of interest 
 2. Click on the delete button at the bottom of the modal
 
-![Delete poi](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2FDeletepoi.gif?alt=media&token=a5f68456-6ac7-4384-a7ee-93075b338192)
+![Delete poi](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/Deletepoi.gif)
 
 **Deleting an image file**
 1. Click on the pencil icon next to the point of interest 
@@ -57,7 +57,7 @@ This page is documentation of how to add history excerpts and update the map wil
 3. Click delete button
 4. Confirm deletion
 
-![Delete media file gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fdeletefile2.gif?alt=media&token=1d3a028d-c49c-4ff6-b9b0-9d0bba1195d4)
+![Delete media file gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/deletefile2.gif)
 
 **Deleting an audio file**
 1. Click the audio tab
@@ -65,7 +65,7 @@ This page is documentation of how to add history excerpts and update the map wil
 3. Click the delete button
 4. Confirm deletion
 
-**Video guide on logging into firebase:**
+**Logging into firebase:**
 1. Go to link: https://console.firebase.google.com
 2. Log in using the login credentials
 
@@ -74,4 +74,4 @@ This page is documentation of how to add history excerpts and update the map wil
 2. Click on the "Add User" button
 3. Enter in the email and password of the new user
 
-![Add new user login gif](https://firebasestorage.googleapis.com/v0/b/uwacampusmap-eed18.appspot.com/o/adminguides%2Fadduser.gif?alt=media&token=663097f9-ca92-4bbd-83e8-901886cc9aab)
+![Add new user login gif](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/adduser.gif)
