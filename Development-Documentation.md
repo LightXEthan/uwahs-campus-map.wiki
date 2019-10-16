@@ -163,39 +163,36 @@ Start by importing the Documentation. This is the component folder name from the
 Now we can build the component. Congratulations! You can now visit the page and see the text you’ve entered. You can complete the ReactJS tutorial to learn more about building a component. You can see the commit for adding the documentation component here: https://github.com/LightXEthan/uwahs-campus-map/commit/b96cd81ebd0a7ce222198c4346b9e3b73ae01e1b
 
 # File structure
-* documentation/ - holds all the documentation produced during the project
-* functions/ - 
-* public/ -
-* src/ - 
-  * components/
-    * About/
-    * Admin/
-    * App/
-    * Firebase/
-    * Map/
-    * MapPage/
-    * MapPOIList/
-    * Navigation/
-    * PasswordChange/
-    * PasswordForget/
-    * POIEditForm/
-    * POIForm/
-    * POIList/
-    * Session/
-    * SignIn/
-    * SignOut/
-  * constants/
-  * index.js
-  * serviceWorker.js
-* .env_template - Holds the API Keys after renaming to `.env`
-* .gitignore - Tells to git to ignore specific files
-* Azure-pipelines.yml - Azure CI pipeline
-* cors.json
-* firebase.json
-* firebase.index.json
-* firestore.rules
-* package.json
-* Storage.rules
+- public/
+- src/
+  - components/
+    - About/ - contains the elements for an about page. 
+    - Admin/ - Sets up the admin page with a POIForm/POIList
+    - App/ - Sets up the routes and links to each major class
+    - Firebase/ - Methods for firebase comms and connection to firebase. 
+    - Map/ - Displays Google Maps Interface and sets parameters. 
+    - MapPage/ - Sets up the Maps interface and App-specific functionality. 
+    - MapPOIList/ - Lists the POI’s with search bar at top. 
+    - Navigation/ - The Navigation bar at the top of the screen (if Admin)
+    - PasswordChange/ - Modal for changing password (init from top button)
+    - PasswordForget/ - Sets up the page for forgot password email. 
+    - POIEditForm/ - Sets up the modals for editing POI’s in the admin FE. 
+    - POIForm/ - Sets up the modals for adding a new POI in admin FE. 
+    - POIList/ - Lists the POI’s in the database. 
+    - SignIn/ - Admin Sign in Page functionality. 
+    - SignOut/ - Button and handler for Firebase Sign Out. 
+  - constants/ - Links in with the App/ Routing. 
+  - index.js - Tells the DOM to render the whole app. 
+  - serviceWorker.js - PWA-like functionality, most serviceWorker stuff Not in use. 
+- .env_template - Holds the API Keys after renaming to `.env`
+- .gitignore - Tells git to ignore specific files
+- Azure-pipelines.yml - Azure CI pipeline
+- cors.json
+- firebase.json
+- firebase.index.json
+- firestore.rules
+- package.json
+- Storage.rules
 
 # Sections - Made up of components
 * Map
