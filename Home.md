@@ -10,6 +10,8 @@ Document References
 * [**Development documentation**](https://github.com/LightXEthan/uwahs-campus-map/wiki/Development-Documentation) - in-depth discussion about the coding of the web application.
 * [**Admin Front Diagrams**](https://drive.google.com/file/d/1rd0uGXdCSRIlMahFEgHk-piAb9ct_FZT/view?usp=sharing) - visually shows the front-end and back-end communication through Firebase
 * [**Features list**](https://docs.google.com/document/d/1kpMvJaiLlomzpa7K1it8GGiX65XhJtDIS1MnrxwAlVg/edit#) - A list of features and ideas for the future development of the project.
+* [**Admin Front Features Diagrams**](https://drive.google.com/open?id=1rd0uGXdCSRIlMahFEgHk-piAb9ct_FZT)
+* [**Class structure**](https://drive.google.com/open?id=16ypkQ7O1FUnecIYv4vCQnZ6g9zq-wXz-)
 
 ## Demo
 ![Demo User](https://github.com/LightXEthan/uwahs-campus-map/blob/docs/demos/demo/mainDemoUser.gif)
