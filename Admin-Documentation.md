@@ -1,4 +1,4 @@
-This page is documentation of how to add history excerpts and update the map will be created for maintaining the system which will be done by members of the UWAHS. This will include the services that have a significant financial component if the solution is scaled up. [Admin Docs (Google Docs)](https://docs.google.com/document/d/10gdYadvstPJsvLgVOITtL9broGYZLcEHMGWToa03S_E/edit?usp=sharing)
+This page is documentation on how to add points of interest with history excerpts which will be updated to the map. This will be used by members of the UWAHS and volunteers. More info about the services that have a financial component for scaling the application can be seen in the [Admin Docs (Google Docs).](https://docs.google.com/document/d/10gdYadvstPJsvLgVOITtL9broGYZLcEHMGWToa03S_E/edit?usp=sharing)
 
 **What’s found in a point of interest (poi)**
 * Name of poi
