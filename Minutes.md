@@ -1,1 +1,0 @@
-This contains a copy of the minutes from each week
